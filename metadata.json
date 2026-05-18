@@ -1,0 +1,6 @@
+{
+  "name": "365 motivos para te amar ❤️",
+  "description": "Uma experiência visual elegante e romântica para entrega de materiais digitais de Dia dos Namorados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
